@@ -78,7 +78,3 @@ You can also check out my freelance's services&nbsp;: https://services.dylan-ver
 [![](https://komarev.com/ghpvc/?username=SiraeDWT&color=yellow&style=for-the-badge)](#)
 [![](https://img.shields.io/badge/Experience-Junior-green?style=for-the-badge&logo=github&logoColor=white)](#)
 [![](https://img.shields.io/badge/Languages-Fran%C3%A7ais%20%2F%20English%20-blue?style=for-the-badge&logo=googletranslate&logoColor=white)](#)
-
----
-
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=SiraeDWT&theme=github-dark-blue&hide_border=true&background=0d1117" />
