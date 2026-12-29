@@ -3,17 +3,16 @@
 ---
 
 # 🤝 Welcome
-Hi&#8239;! My name is Dylan 👋 I’m Web Developer and Designer 😄  
-I got my bachelor's degree from Haute École Albert Jacquard in Belgium.  
-I'm looking to improve my coding skills.
+Hi&#8239;! My name is Dylan 👋 I’m Web Developer and UX Designer 😄  
+I got my first bachelor's degree from EICVN and my second bachelor's degree from Haute École Albert Jacquard in Belgium.  
 
-You can check out my portfolio&nbsp;: https://dylan-vercalsteren.be/  
+You can check out my portfolio&nbsp;: https://portfolio.dylan-vercalsteren.be/  
 You can also check out my freelance's services&nbsp;: https://services.dylan-vercalsteren.be/
 
 ## Networks
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml;base64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/dylan-vercalsteren-b7bb68257/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-e3398d?style=for-the-badge&logo=safari&logoColor=white)](https://dylan-vercalsteren.be/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-e3398d?style=for-the-badge&logo=safari&logoColor=white)](https://portfolio.dylan-vercalsteren.be/)
 [![Freelance](https://img.shields.io/badge/Freelance-080808?style=for-the-badge&logo=rocket&logoColor=white)](https://services.dylan-vercalsteren.be/)
 [![Github](https://img.shields.io/badge/github-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SiraeDWT)
 
@@ -49,12 +48,12 @@ You can also check out my freelance's services&nbsp;: https://services.dylan-ver
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757.svg?style=for-the-badge&logo=claude&logoColor=white)](https://claude.com/claude-code)
 [![Netlify](https://img.shields.io/badge/Netlify-00C7B7.svg?style=for-the-badge&logo=netlify&logoColor=white)](https://www.netlify.com/)
 [![Sanity](https://img.shields.io/badge/Sanity-F03E2F.svg?style=for-the-badge&logo=sanity&logoColor=white)](https://www.sanity.io/)
-[![Keystatic](https://img.shields.io/badge/Keystatic-171717.svg?style=for-the-badge&logo=data%3Aimage%2Fpng;base64%2CiVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAACIUlEQVR42tWawVHjQBBF%2F0j2kSA4QQibAD5uCAtFHiA47JEYSIAE7Aw2gSUUqLXktwdatVNTliwv8tAzVS6NfLBe%2F%2F5qtWYsZRpAAGqb%2FwDOVMow%2BIXNn4AXm9elwd%2FxMa7tfFES%2FL3BvwEX9l1VCnxj8B3wG1iWpPyDwb%2Fb8dm1%2FweU39oH4Mat%2FweU3wI7m%2F8BLl36%2FwB8Z%2BevJSjf7FF%2B69b%2FE2wD0NrxFqjdZGEifJyF8z4DX56FCbYhCaID1sBV9BvVlwQyUfmxsQZW%2Bxo97%2FBtVJEANlkDOdI2hwLZJRk5rbVmsM3UQObPyIng81hrRtvkt1YG5f%2FLWt7hx6y1Br4bW5CkagheUh1CaIFGUiOplVRLChkfObUxdpK2klaSvoUQGORwonz6FO%2BbwbvRVtw5fHOwk43WbRpn8A%2F9W1zv%2FX3wVbL0UST8z%2BjVr3Vkm0H46l8MBEm%2FJG0kLa0C7KwCZGt07XoLSY8hhEe7JzurPJOfASurubEqrSvbDN3EcYkCrjIFcpRtpgYSkoxsogt2MwbyeeWPDGTOjJwOPoO15rVNZmvlUf4T1vILP9Fa3cjySl7bHBFI30edR5A7l8oPBLGwQG6T5UT%2F8Ekn%2B5ws6Pq0zUgWXqOK5F%2F5pJu9tE6WYuDj7SLgZs%2BWkm%2FbDPj%2FvQjlkyCWtoXaFaN84v8L28QuBz7x%2F3Wy9OEfPvH%2FC%2FBUFHwUxFn0B446J%2Fxf5AvPAPJ%2FJqcAAAAASUVORK5CYII%3D)](https://keystatic.com/)
 
 ## Interests/Future Learnings
 
 [![React](https://img.shields.io/badge/react-58c4dc.svg?style=for-the-badge&logo=React&logoColor=white)](https://react.dev/)
 [![Typescript](https://img.shields.io/badge/typescript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Next](https://img.shields.io/badge/next.js-0057FF?style=for-the-badge&logo=Next.js&logoColor=white)](https://nextjs.org/)
 
 ## Already used
 
